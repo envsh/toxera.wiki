@@ -14,4 +14,4 @@ by others:
 * 47.91.166.18 UDP: 33556, TCP: 33556,3389,443, BEB842FDF490F9EF9F7453E8DABDFF3929AB33F4490287182E8DA6EDAC3CFA18 
 
 
-use this maybe faster.
+use this maybe get low chat lantecy.
